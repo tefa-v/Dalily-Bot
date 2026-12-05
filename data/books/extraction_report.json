@@ -1,0 +1,92 @@
+[
+  {
+    "file": "تدريس مصغر.pdf",
+    "subject": "التعليم والتدريس المصغر",
+    "pages": 163,
+    "chars": 259628,
+    "words": 43206,
+    "empty_pages": 0,
+    "text_layer": true,
+    "txt_bytes": 471461
+  },
+  {
+    "file": "انتاج برامج الفيديو.pdf",
+    "subject": "إنتاج برامج الفيديو",
+    "pages": 243,
+    "chars": 218754,
+    "words": 30203,
+    "empty_pages": 12,
+    "text_layer": true,
+    "txt_bytes": 356951
+  },
+  {
+    "file": "انتاج ومعالجة الصور والرسومات التعليمية.pdf",
+    "subject": "إنتاج ومعالجة الصور الرقمية",
+    "pages": 336,
+    "chars": 297572,
+    "words": 50820,
+    "empty_pages": 7,
+    "text_layer": true,
+    "txt_bytes": 556107
+  },
+  {
+    "file": "تصميم المواقع الالكترونية.pdf",
+    "subject": "تصميم المواقع الإلكترونية",
+    "pages": 259,
+    "chars": 214323,
+    "words": 32626,
+    "empty_pages": 0,
+    "text_layer": true,
+    "txt_bytes": 369301
+  },
+  {
+    "file": "تصميم المواقف التعليمية.pdf",
+    "subject": "تصميم وإنشاء المواقف التعليمية",
+    "pages": 242,
+    "chars": 246971,
+    "words": 47060,
+    "empty_pages": 1,
+    "text_layer": true,
+    "txt_bytes": 415765
+  },
+  {
+    "file": "علم نفس النمو.pdf",
+    "subject": "علم نفس النمو",
+    "pages": 254,
+    "chars": 491359,
+    "words": 88721,
+    "empty_pages": 4,
+    "text_layer": true,
+    "txt_bytes": 845492
+  },
+  {
+    "file": "حاسب آلي نوافذ.pdf",
+    "subject": "حاسب آلي (نوافذ)",
+    "pages": 174,
+    "chars": 140508,
+    "words": 20047,
+    "empty_pages": 11,
+    "text_layer": true,
+    "txt_bytes": 247478
+  },
+  {
+    "file": "تاريخ التربية.pdf",
+    "subject": "تاريخ التربية",
+    "pages": 182,
+    "chars": 223997,
+    "words": 37624,
+    "empty_pages": 1,
+    "text_layer": true,
+    "txt_bytes": 404999
+  },
+  {
+    "file": "برمجة 2.pdf",
+    "subject": "برمجة 2",
+    "pages": 153,
+    "chars": 72971,
+    "words": 11224,
+    "empty_pages": 0,
+    "text_layer": true,
+    "txt_bytes": 113987
+  }
+]
