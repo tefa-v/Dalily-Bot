@@ -1,0 +1,11 @@
+.env
+.env.*
+!.env.example
+data/dalili.db
+data/uploads/
+__pycache__/
+*.py[cod]
+venv/
+.venv/
+*.log
+.DS_Store
